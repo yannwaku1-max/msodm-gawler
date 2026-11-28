@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or these data, please cite the article."
+title: "MSODM: Mineral-System Occurrence-Detection Model, Gawler Craton demonstration"
+authors:
+  - family-names: "Mpaka"
+    given-names: "Yann Waku"
+    affiliation: "Université de Kinshasa; Montage Gold Corp."
+  - family-names: "Diakondua"
+    given-names: "Ridi"
+    affiliation: "Université de Kinshasa"
+  - family-names: "Tresor"
+    given-names: "Hubert"
+    affiliation: "Université de Kinshasa"
+  - family-names: "Kula"
+    given-names: "Dieu-Merci"
+    affiliation: "Université de Kinshasa"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Mineral-system occurrence-detection modelling separates geological favourability from exploration visibility"
+  authors:
+    - family-names: "Mpaka"
+      given-names: "Yann Waku"
+    - family-names: "Diakondua"
+      given-names: "Ridi"
+    - family-names: "Tresor"
+      given-names: "Hubert"
+    - family-names: "Kula"
+      given-names: "Dieu-Merci"
+  journal: "Natural Resources Research"
+  status: submitted
