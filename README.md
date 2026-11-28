@@ -70,5 +70,5 @@ lists each one. The code is released under the MIT licence. Derived tables in `d
 
 ## Use of AI
 
-A large language model (Claude, Anthropic) assisted with code development and figure production.
+A large language model (Claude, Anthropic) assisted with code development.
 The authors verified all outputs and are responsible for the method and its results.
