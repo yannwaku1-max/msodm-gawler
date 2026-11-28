@@ -1,0 +1,26 @@
+{
+ "grid_competition_1km": {
+  "cs": 1000,
+  "x_base": -51000.0,
+  "y_base": -3435000.0,
+  "ncol": 553,
+  "nrow": 444,
+  "n": 233414
+ },
+ "grid_corridor_2p5km": {
+  "cs": 2500,
+  "x_base": -280000.0,
+  "y_base": -3642500.0,
+  "ncol": 349,
+  "nrow": 281,
+  "n": 43299
+ },
+ "grid_craton_5km": {
+  "cs": 5000,
+  "x_base": -290000.0,
+  "y_base": -3925000.0,
+  "ncol": 180,
+  "nrow": 209,
+  "n": 26841
+ }
+}
