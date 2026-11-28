@@ -1,0 +1,73 @@
+model,scenario,cluster,site_name,pct
+G_geology_no_MSODM,(none),XE01,KHAMSIN,0.850263676556757
+G_geology_no_MSODM,(none),XE01,CARRAPATEENA,0.8982581366856656
+G_geology_no_MSODM,(none),XE01,FREMANTLE DOCTOR,0.9027859159431098
+G_geology_no_MSODM,(none),XE02,OAK DAM WEST,0.7399456666489107
+G_geology_no_MSODM,(none),XE02,OAK DAM EAST,0.9368241623608373
+G_geology_no_MSODM,(none),XE03,PROMINENT HILL,0.9981888882970223
+G_geology_no_MSODM,(none),XE04,OLYMPIC DAM,0.9544025994779737
+G_geology_no_MSODM,(none),XE05,PUNT HILL,0.8144143184360518
+G_geology_no_MSODM,(none),XE06,HILLSIDE,0.7002610131571938
+GO_geology_with_occurrence_observation,SC01,XE01,KHAMSIN,0.841580993980717
+GO_geology_with_occurrence_observation,SC01,XE01,CARRAPATEENA,0.8923453896553561
+GO_geology_with_occurrence_observation,SC01,XE01,FREMANTLE DOCTOR,0.898631012624514
+GO_geology_with_occurrence_observation,SC01,XE02,OAK DAM WEST,0.711180951366324
+GO_geology_with_occurrence_observation,SC01,XE02,OAK DAM EAST,0.9354391945879721
+GO_geology_with_occurrence_observation,SC01,XE03,PROMINENT HILL,0.9981888882970223
+GO_geology_with_occurrence_observation,SC01,XE04,OLYMPIC DAM,0.9500878921855856
+GO_geology_with_occurrence_observation,SC01,XE05,PUNT HILL,0.7592286794864965
+GO_geology_with_occurrence_observation,SC01,XE06,HILLSIDE,0.7194907580035157
+GO_geology_with_occurrence_observation,SC02,XE01,KHAMSIN,0.8425930858147339
+GO_geology_with_occurrence_observation,SC02,XE01,CARRAPATEENA,0.8941565013583338
+GO_geology_with_occurrence_observation,SC02,XE01,FREMANTLE DOCTOR,0.9004421243274916
+GO_geology_with_occurrence_observation,SC02,XE02,OAK DAM WEST,0.7183721301869707
+GO_geology_with_occurrence_observation,SC02,XE02,OAK DAM EAST,0.9358653385180845
+GO_geology_with_occurrence_observation,SC02,XE03,PROMINENT HILL,0.9981888882970223
+GO_geology_with_occurrence_observation,SC02,XE04,OLYMPIC DAM,0.9508869120545465
+GO_geology_with_occurrence_observation,SC02,XE05,PUNT HILL,0.773717573110318
+GO_geology_with_occurrence_observation,SC02,XE06,HILLSIDE,0.7157087306237682
+GO_geology_with_occurrence_observation,SC03,XE01,KHAMSIN,0.8417940659457732
+GO_geology_with_occurrence_observation,SC03,XE01,CARRAPATEENA,0.8930911415330528
+GO_geology_with_occurrence_observation,SC03,XE01,FREMANTLE DOCTOR,0.8991104245458904
+GO_geology_with_occurrence_observation,SC03,XE02,OAK DAM WEST,0.714377030842167
+GO_geology_with_occurrence_observation,SC03,XE02,OAK DAM EAST,0.9356522665530282
+GO_geology_with_occurrence_observation,SC03,XE03,PROMINENT HILL,0.9981888882970223
+GO_geology_with_occurrence_observation,SC03,XE04,OLYMPIC DAM,0.9499813562030576
+GO_geology_with_occurrence_observation,SC03,XE05,PUNT HILL,0.7631705108400362
+GO_geology_with_occurrence_observation,SC03,XE06,HILLSIDE,0.7175198423267458
+GO_geology_with_occurrence_observation,SC04,XE01,KHAMSIN,0.8499440686091727
+GO_geology_with_occurrence_observation,SC04,XE01,CARRAPATEENA,0.8985244766419859
+GO_geology_with_occurrence_observation,SC04,XE01,FREMANTLE DOCTOR,0.9027859159431098
+GO_geology_with_occurrence_observation,SC04,XE02,OAK DAM WEST,0.7391466467799499
+GO_geology_with_occurrence_observation,SC04,XE02,OAK DAM EAST,0.9367708943695733
+GO_geology_with_occurrence_observation,SC04,XE03,PROMINENT HILL,0.9981888882970223
+GO_geology_with_occurrence_observation,SC04,XE04,OLYMPIC DAM,0.9543493314867096
+GO_geology_with_occurrence_observation,SC04,XE05,PUNT HILL,0.8122835987854898
+GO_geology_with_occurrence_observation,SC04,XE06,HILLSIDE,0.7009534970436265
+GO_geology_with_occurrence_observation,SC05,XE01,KHAMSIN,0.8281041921909125
+GO_geology_with_occurrence_observation,SC05,XE01,CARRAPATEENA,0.8527672721461673
+GO_geology_with_occurrence_observation,SC05,XE01,FREMANTLE DOCTOR,0.8574015873861397
+GO_geology_with_occurrence_observation,SC05,XE02,OAK DAM WEST,0.7548074362115804
+GO_geology_with_occurrence_observation,SC05,XE02,OAK DAM EAST,0.9208970329728866
+GO_geology_with_occurrence_observation,SC05,XE03,PROMINENT HILL,0.9947797368561232
+GO_geology_with_occurrence_observation,SC05,XE04,OLYMPIC DAM,0.9940872529696905
+GO_geology_with_occurrence_observation,SC05,XE05,PUNT HILL,0.9002823203536995
+GO_geology_with_occurrence_observation,SC05,XE06,HILLSIDE,0.6568476002769935
+GO_geology_with_occurrence_observation,SC06,XE01,KHAMSIN,0.8496244606615885
+GO_geology_with_occurrence_observation,SC06,XE01,CARRAPATEENA,0.8985777446332499
+GO_geology_with_occurrence_observation,SC06,XE01,FREMANTLE DOCTOR,0.9031587918819581
+GO_geology_with_occurrence_observation,SC06,XE02,OAK DAM WEST,0.7374420710595003
+GO_geology_with_occurrence_observation,SC06,XE02,OAK DAM EAST,0.9367708943695733
+GO_geology_with_occurrence_observation,SC06,XE03,PROMINENT HILL,0.9981888882970223
+GO_geology_with_occurrence_observation,SC06,XE04,OLYMPIC DAM,0.9540829915303893
+GO_geology_with_occurrence_observation,SC06,XE05,PUNT HILL,0.810419219091248
+GO_geology_with_occurrence_observation,SC06,XE06,HILLSIDE,0.7014329089650029
+GO_geology_with_occurrence_observation,SC07,XE01,KHAMSIN,0.8457891652905769
+GO_geology_with_occurrence_observation,SC07,XE01,CARRAPATEENA,0.8972460448516486
+GO_geology_with_occurrence_observation,SC07,XE01,FREMANTLE DOCTOR,0.9032120598732222
+GO_geology_with_occurrence_observation,SC07,XE02,OAK DAM WEST,0.7275874926756511
+GO_geology_with_occurrence_observation,SC07,XE02,OAK DAM EAST,0.936344750439461
+GO_geology_with_occurrence_observation,SC07,XE03,PROMINENT HILL,0.9981888882970223
+GO_geology_with_occurrence_observation,SC07,XE04,OLYMPIC DAM,0.9521120758536196
+GO_geology_with_occurrence_observation,SC07,XE05,PUNT HILL,0.7933734618867523
+GO_geology_with_occurrence_observation,SC07,XE06,HILLSIDE,0.7078783359079529

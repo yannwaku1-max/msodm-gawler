@@ -1,0 +1,193 @@
+model,scenario,fold,site,pct
+G_geology_no_MSODM,(none),XE01,OLYMPIC DAM,0.9947797368561232
+G_geology_no_MSODM,(none),XE01,PROMINENT HILL,0.9985084962446066
+G_geology_no_MSODM,(none),XE01,NGEA-V2-050,0.8626218505300165
+G_geology_no_MSODM,(none),XE01,NGEA-V2-026,0.8810525755073776
+G_geology_no_MSODM,(none),XE02,OLYMPIC DAM,0.9839130666382571
+G_geology_no_MSODM,(none),XE02,PROMINENT HILL,0.9987748362009269
+G_geology_no_MSODM,(none),XE02,NGEA-V2-050,0.8532466840675438
+G_geology_no_MSODM,(none),XE02,NGEA-V2-026,0.8995898364672669
+G_geology_no_MSODM,(none),XE03,OLYMPIC DAM,0.9768284238001385
+G_geology_no_MSODM,(none),XE03,PROMINENT HILL,0.9981888882970223
+G_geology_no_MSODM,(none),XE03,NGEA-V2-050,0.7981143131092526
+G_geology_no_MSODM,(none),XE03,NGEA-V2-026,0.8183028817983273
+G_geology_no_MSODM,(none),XE04,OLYMPIC DAM,0.9544025994779737
+G_geology_no_MSODM,(none),XE04,PROMINENT HILL,0.9974431364193256
+G_geology_no_MSODM,(none),XE04,NGEA-V2-050,0.830874127736643
+G_geology_no_MSODM,(none),XE04,NGEA-V2-026,0.8572950514036116
+G_geology_no_MSODM,(none),XE05,OLYMPIC DAM,0.9611143663772439
+G_geology_no_MSODM,(none),XE05,PROMINENT HILL,0.9974964044105897
+G_geology_no_MSODM,(none),XE05,NGEA-V2-050,0.8697597613593991
+G_geology_no_MSODM,(none),XE05,NGEA-V2-026,0.8739679326692591
+G_geology_no_MSODM,(none),XE06,OLYMPIC DAM,0.9754967240185373
+G_geology_no_MSODM,(none),XE06,PROMINENT HILL,0.9981888882970223
+G_geology_no_MSODM,(none),XE06,NGEA-V2-050,0.7581100516699515
+G_geology_no_MSODM,(none),XE06,NGEA-V2-026,0.7717466574335482
+GO_geology_with_occurrence_observation,SC01,XE01,OLYMPIC DAM,0.9937676450221062
+GO_geology_with_occurrence_observation,SC01,XE01,PROMINENT HILL,0.9988281041921909
+GO_geology_with_occurrence_observation,SC01,XE01,NGEA-V2-050,0.9030522558994301
+GO_geology_with_occurrence_observation,SC01,XE01,NGEA-V2-026,0.9199382091301337
+GO_geology_with_occurrence_observation,SC01,XE02,OLYMPIC DAM,0.982794438821712
+GO_geology_with_occurrence_observation,SC01,XE02,PROMINENT HILL,0.9987215682096628
+GO_geology_with_occurrence_observation,SC01,XE02,NGEA-V2-050,0.8942097693495978
+GO_geology_with_occurrence_observation,SC01,XE02,NGEA-V2-026,0.9291003036275503
+GO_geology_with_occurrence_observation,SC01,XE03,OLYMPIC DAM,0.9740584882544079
+GO_geology_with_occurrence_observation,SC01,XE03,PROMINENT HILL,0.9981888882970223
+GO_geology_with_occurrence_observation,SC01,XE03,NGEA-V2-050,0.8477068129760826
+GO_geology_with_occurrence_observation,SC01,XE03,NGEA-V2-026,0.8666169498748202
+GO_geology_with_occurrence_observation,SC01,XE04,OLYMPIC DAM,0.9500878921855856
+GO_geology_with_occurrence_observation,SC01,XE04,PROMINENT HILL,0.9972833324455335
+GO_geology_with_occurrence_observation,SC01,XE04,NGEA-V2-050,0.8730623768177702
+GO_geology_with_occurrence_observation,SC01,XE04,NGEA-V2-026,0.8988440845895701
+GO_geology_with_occurrence_observation,SC01,XE05,OLYMPIC DAM,0.955787567250839
+GO_geology_with_occurrence_observation,SC01,XE05,PROMINENT HILL,0.9972833324455335
+GO_geology_with_occurrence_observation,SC01,XE05,NGEA-V2-050,0.9069940872529697
+GO_geology_with_occurrence_observation,SC01,XE05,NGEA-V2-026,0.9085921269908912
+GO_geology_with_occurrence_observation,SC01,XE06,OLYMPIC DAM,0.9721941085601662
+GO_geology_with_occurrence_observation,SC01,XE06,PROMINENT HILL,0.9980290843232301
+GO_geology_with_occurrence_observation,SC01,XE06,NGEA-V2-050,0.792095030096415
+GO_geology_with_occurrence_observation,SC01,XE06,NGEA-V2-026,0.8049858839823151
+GO_geology_with_occurrence_observation,SC02,XE01,OLYMPIC DAM,0.9938741810046343
+GO_geology_with_occurrence_observation,SC02,XE01,PROMINENT HILL,0.9987215682096628
+GO_geology_with_occurrence_observation,SC02,XE01,NGEA-V2-050,0.8963404890001598
+GO_geology_with_occurrence_observation,SC02,XE01,NGEA-V2-026,0.9130666382570714
+GO_geology_with_occurrence_observation,SC02,XE02,OLYMPIC DAM,0.9830607787780323
+GO_geology_with_occurrence_observation,SC02,XE02,PROMINENT HILL,0.9987215682096628
+GO_geology_with_occurrence_observation,SC02,XE02,NGEA-V2-050,0.8882437543280243
+GO_geology_with_occurrence_observation,SC02,XE02,NGEA-V2-026,0.924572524370106
+GO_geology_with_occurrence_observation,SC02,XE03,OLYMPIC DAM,0.9747509721408406
+GO_geology_with_occurrence_observation,SC02,XE03,PROMINENT HILL,0.9981888882970223
+GO_geology_with_occurrence_observation,SC02,XE03,NGEA-V2-050,0.8388643264262504
+GO_geology_with_occurrence_observation,SC02,XE03,NGEA-V2-026,0.8590528951153252
+GO_geology_with_occurrence_observation,SC02,XE04,OLYMPIC DAM,0.9508869120545465
+GO_geology_with_occurrence_observation,SC02,XE04,PROMINENT HILL,0.9972833324455335
+GO_geology_with_occurrence_observation,SC02,XE04,NGEA-V2-050,0.865338518084483
+GO_geology_with_occurrence_observation,SC02,XE04,NGEA-V2-026,0.8918127097427156
+GO_geology_with_occurrence_observation,SC02,XE05,OLYMPIC DAM,0.9568529270761199
+GO_geology_with_occurrence_observation,SC02,XE05,PROMINENT HILL,0.9973366004367975
+GO_geology_with_occurrence_observation,SC02,XE05,NGEA-V2-050,0.8998561764235871
+GO_geology_with_occurrence_observation,SC02,XE05,NGEA-V2-026,0.9028924519256378
+GO_geology_with_occurrence_observation,SC02,XE06,OLYMPIC DAM,0.9729931284291269
+GO_geology_with_occurrence_observation,SC02,XE06,PROMINENT HILL,0.9980823523144943
+GO_geology_with_occurrence_observation,SC02,XE06,NGEA-V2-050,0.7863953550311618
+GO_geology_with_occurrence_observation,SC02,XE06,NGEA-V2-026,0.7991264049432696
+GO_geology_with_occurrence_observation,SC03,XE01,OLYMPIC DAM,0.9937676450221062
+GO_geology_with_occurrence_observation,SC03,XE01,PROMINENT HILL,0.9987215682096628
+GO_geology_with_occurrence_observation,SC03,XE01,NGEA-V2-050,0.9003888563362276
+GO_geology_with_occurrence_observation,SC03,XE01,NGEA-V2-026,0.9172748095669312
+GO_geology_with_occurrence_observation,SC03,XE02,OLYMPIC DAM,0.9829009748042401
+GO_geology_with_occurrence_observation,SC03,XE02,PROMINENT HILL,0.9987215682096628
+GO_geology_with_occurrence_observation,SC03,XE02,NGEA-V2-050,0.892238853672828
+GO_geology_with_occurrence_observation,SC03,XE02,NGEA-V2-026,0.9275022638896288
+GO_geology_with_occurrence_observation,SC03,XE03,OLYMPIC DAM,0.9742715602194641
+GO_geology_with_occurrence_observation,SC03,XE03,PROMINENT HILL,0.9981888882970223
+GO_geology_with_occurrence_observation,SC03,XE03,NGEA-V2-050,0.8443509295264475
+GO_geology_with_occurrence_observation,SC03,XE03,NGEA-V2-026,0.8635806743727694
+GO_geology_with_occurrence_observation,SC03,XE04,OLYMPIC DAM,0.9499813562030576
+GO_geology_with_occurrence_observation,SC03,XE04,PROMINENT HILL,0.9972833324455335
+GO_geology_with_occurrence_observation,SC03,XE04,NGEA-V2-050,0.8706120492196239
+GO_geology_with_occurrence_observation,SC03,XE04,NGEA-V2-026,0.8964470249826879
+GO_geology_with_occurrence_observation,SC03,XE05,OLYMPIC DAM,0.9558408352421031
+GO_geology_with_occurrence_observation,SC03,XE05,PROMINENT HILL,0.9972833324455335
+GO_geology_with_occurrence_observation,SC03,XE05,NGEA-V2-050,0.9047035636286156
+GO_geology_with_occurrence_observation,SC03,XE05,NGEA-V2-026,0.9066212113141213
+GO_geology_with_occurrence_observation,SC03,XE06,OLYMPIC DAM,0.9723539125339583
+GO_geology_with_occurrence_observation,SC03,XE06,PROMINENT HILL,0.9980290843232301
+GO_geology_with_occurrence_observation,SC03,XE06,NGEA-V2-050,0.789911042454589
+GO_geology_with_occurrence_observation,SC03,XE06,NGEA-V2-026,0.8032813082618654
+GO_geology_with_occurrence_observation,SC04,XE01,OLYMPIC DAM,0.9947797368561232
+GO_geology_with_occurrence_observation,SC04,XE01,PROMINENT HILL,0.9985617642358706
+GO_geology_with_occurrence_observation,SC04,XE01,NGEA-V2-050,0.8645394982155223
+GO_geology_with_occurrence_observation,SC04,XE01,NGEA-V2-026,0.8827038832365631
+GO_geology_with_occurrence_observation,SC04,XE02,OLYMPIC DAM,0.983806530655729
+GO_geology_with_occurrence_observation,SC04,XE02,PROMINENT HILL,0.9987215682096628
+GO_geology_with_occurrence_observation,SC04,XE02,NGEA-V2-050,0.8550045277792574
+GO_geology_with_occurrence_observation,SC04,XE02,NGEA-V2-026,0.9010280722313961
+GO_geology_with_occurrence_observation,SC04,XE03,OLYMPIC DAM,0.9767751558088744
+GO_geology_with_occurrence_observation,SC04,XE03,PROMINENT HILL,0.9981888882970223
+GO_geology_with_occurrence_observation,SC04,XE03,NGEA-V2-050,0.800564640707399
+GO_geology_with_occurrence_observation,SC04,XE03,NGEA-V2-026,0.8216054972566984
+GO_geology_with_occurrence_observation,SC04,XE04,OLYMPIC DAM,0.9543493314867096
+GO_geology_with_occurrence_observation,SC04,XE04,PROMINENT HILL,0.9974431364193256
+GO_geology_with_occurrence_observation,SC04,XE04,NGEA-V2-050,0.8334309913173175
+GO_geology_with_occurrence_observation,SC04,XE04,NGEA-V2-026,0.8595323070367017
+GO_geology_with_occurrence_observation,SC04,XE05,OLYMPIC DAM,0.9607947584296597
+GO_geology_with_occurrence_observation,SC04,XE05,PROMINENT HILL,0.9974964044105897
+GO_geology_with_occurrence_observation,SC04,XE05,NGEA-V2-050,0.8723698929313376
+GO_geology_with_occurrence_observation,SC04,XE05,NGEA-V2-026,0.8765247962499334
+GO_geology_with_occurrence_observation,SC04,XE06,OLYMPIC DAM,0.9754434560272732
+GO_geology_with_occurrence_observation,SC04,XE06,PROMINENT HILL,0.9981888882970223
+GO_geology_with_occurrence_observation,SC04,XE06,NGEA-V2-050,0.7601342353379854
+GO_geology_with_occurrence_observation,SC04,XE06,NGEA-V2-026,0.7730250892238854
+GO_geology_with_occurrence_observation,SC05,XE01,OLYMPIC DAM,0.997922548340702
+GO_geology_with_occurrence_observation,SC05,XE01,PROMINENT HILL,0.9883875779044372
+GO_geology_with_occurrence_observation,SC05,XE01,NGEA-V2-050,0.8033878442443936
+GO_geology_with_occurrence_observation,SC05,XE01,NGEA-V2-026,0.8102061471261919
+GO_geology_with_occurrence_observation,SC05,XE02,OLYMPIC DAM,0.9938209130133703
+GO_geology_with_occurrence_observation,SC05,XE02,PROMINENT HILL,0.9974431364193256
+GO_geology_with_occurrence_observation,SC05,XE02,NGEA-V2-050,0.7864486230224258
+GO_geology_with_occurrence_observation,SC05,XE02,NGEA-V2-026,0.827624780269536
+GO_geology_with_occurrence_observation,SC05,XE03,OLYMPIC DAM,0.996750652532893
+GO_geology_with_occurrence_observation,SC05,XE03,PROMINENT HILL,0.9947797368561232
+GO_geology_with_occurrence_observation,SC05,XE03,NGEA-V2-050,0.7640760666915251
+GO_geology_with_occurrence_observation,SC05,XE03,NGEA-V2-026,0.7818143077824535
+GO_geology_with_occurrence_observation,SC05,XE04,OLYMPIC DAM,0.9940872529696905
+GO_geology_with_occurrence_observation,SC05,XE04,PROMINENT HILL,0.9981888882970223
+GO_geology_with_occurrence_observation,SC05,XE04,NGEA-V2-050,0.7707345655995312
+GO_geology_with_occurrence_observation,SC05,XE04,NGEA-V2-026,0.7934267298780163
+GO_geology_with_occurrence_observation,SC05,XE05,OLYMPIC DAM,0.9926490172055612
+GO_geology_with_occurrence_observation,SC05,XE05,PROMINENT HILL,0.998934640174719
+GO_geology_with_occurrence_observation,SC05,XE05,NGEA-V2-050,0.8083950354232142
+GO_geology_with_occurrence_observation,SC05,XE05,NGEA-V2-026,0.8197943855537208
+GO_geology_with_occurrence_observation,SC05,XE06,OLYMPIC DAM,0.9955254887338199
+GO_geology_with_occurrence_observation,SC05,XE06,PROMINENT HILL,0.9711287487348852
+GO_geology_with_occurrence_observation,SC05,XE06,NGEA-V2-050,0.7118734352527566
+GO_geology_with_occurrence_observation,SC05,XE06,NGEA-V2-026,0.7207691897938528
+GO_geology_with_occurrence_observation,SC06,XE01,OLYMPIC DAM,0.9947264688648592
+GO_geology_with_occurrence_observation,SC06,XE01,PROMINENT HILL,0.9986150322271348
+GO_geology_with_occurrence_observation,SC06,XE01,NGEA-V2-050,0.8667767538486124
+GO_geology_with_occurrence_observation,SC06,XE01,NGEA-V2-026,0.8844617269482767
+GO_geology_with_occurrence_observation,SC06,XE02,OLYMPIC DAM,0.983806530655729
+GO_geology_with_occurrence_observation,SC06,XE02,PROMINENT HILL,0.9987215682096628
+GO_geology_with_occurrence_observation,SC06,XE02,NGEA-V2-050,0.8569221754647632
+GO_geology_with_occurrence_observation,SC06,XE02,NGEA-V2-026,0.9030522558994301
+GO_geology_with_occurrence_observation,SC06,XE03,OLYMPIC DAM,0.9766686198263463
+GO_geology_with_occurrence_observation,SC06,XE03,PROMINENT HILL,0.9981888882970223
+GO_geology_with_occurrence_observation,SC06,XE03,NGEA-V2-050,0.802748628349225
+GO_geology_with_occurrence_observation,SC06,XE03,NGEA-V2-026,0.8240558248548447
+GO_geology_with_occurrence_observation,SC06,XE04,OLYMPIC DAM,0.9540829915303893
+GO_geology_with_occurrence_observation,SC06,XE04,PROMINENT HILL,0.9973898684280615
+GO_geology_with_occurrence_observation,SC06,XE04,NGEA-V2-050,0.8353486390028232
+GO_geology_with_occurrence_observation,SC06,XE04,NGEA-V2-026,0.8615032227134715
+GO_geology_with_occurrence_observation,SC06,XE05,OLYMPIC DAM,0.9606349544558674
+GO_geology_with_occurrence_observation,SC06,XE05,PROMINENT HILL,0.9974964044105897
+GO_geology_with_occurrence_observation,SC06,XE05,NGEA-V2-050,0.873914664677995
+GO_geology_with_occurrence_observation,SC06,XE05,NGEA-V2-026,0.8780695679965909
+GO_geology_with_occurrence_observation,SC06,XE06,OLYMPIC DAM,0.9751771160709529
+GO_geology_with_occurrence_observation,SC06,XE06,PROMINENT HILL,0.9981888882970223
+GO_geology_with_occurrence_observation,SC06,XE06,NGEA-V2-050,0.7616790070846429
+GO_geology_with_occurrence_observation,SC06,XE06,NGEA-V2-026,0.7750492728919193
+GO_geology_with_occurrence_observation,SC07,XE01,OLYMPIC DAM,0.9943003249347467
+GO_geology_with_occurrence_observation,SC07,XE01,PROMINENT HILL,0.9986683002183988
+GO_geology_with_occurrence_observation,SC07,XE01,NGEA-V2-050,0.8829702231928834
+GO_geology_with_occurrence_observation,SC07,XE01,NGEA-V2-026,0.90081500026634
+GO_geology_with_occurrence_observation,SC07,XE02,OLYMPIC DAM,0.9832738507430885
+GO_geology_with_occurrence_observation,SC07,XE02,PROMINENT HILL,0.9987215682096628
+GO_geology_with_occurrence_observation,SC07,XE02,NGEA-V2-050,0.8735950567304107
+GO_geology_with_occurrence_observation,SC07,XE02,NGEA-V2-026,0.9162627177329143
+GO_geology_with_occurrence_observation,SC07,XE03,OLYMPIC DAM,0.9753901880360092
+GO_geology_with_occurrence_observation,SC07,XE03,PROMINENT HILL,0.9981888882970223
+GO_geology_with_occurrence_observation,SC07,XE03,NGEA-V2-050,0.8220849091780749
+GO_geology_with_occurrence_observation,SC07,XE03,NGEA-V2-026,0.843764981622543
+GO_geology_with_occurrence_observation,SC07,XE04,OLYMPIC DAM,0.9521120758536196
+GO_geology_with_occurrence_observation,SC07,XE04,PROMINENT HILL,0.9972833324455335
+GO_geology_with_occurrence_observation,SC07,XE04,NGEA-V2-050,0.8514355723645661
+GO_geology_with_occurrence_observation,SC07,XE04,NGEA-V2-026,0.8783891759441751
+GO_geology_with_occurrence_observation,SC07,XE05,OLYMPIC DAM,0.9585575027965696
+GO_geology_with_occurrence_observation,SC07,XE05,PROMINENT HILL,0.9973366004367975
+GO_geology_with_occurrence_observation,SC07,XE05,NGEA-V2-050,0.8887231662494007
+GO_geology_with_occurrence_observation,SC07,XE05,NGEA-V2-026,0.8919192457252437
+GO_geology_with_occurrence_observation,SC07,XE06,OLYMPIC DAM,0.9742182922282001
+GO_geology_with_occurrence_observation,SC07,XE06,PROMINENT HILL,0.9981888882970223
+GO_geology_with_occurrence_observation,SC07,XE06,NGEA-V2-050,0.7751558088744473
+GO_geology_with_occurrence_observation,SC07,XE06,NGEA-V2-026,0.7888456826293081

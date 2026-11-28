@@ -1,0 +1,28 @@
+grid,cell_size_m,site_name,cluster_id,core_positive,expanded_positive,cell_id,dist_to_nearest_cell_centre_m,site_falls_in_a_grid_cell,cell_onshore,cell_in_competition_area,cell_in_craton
+competition_1km,1000.0,PROMINENT HILL,XE03,False,True,competition_1km_00393_00198,332.4,True,True,True,True
+competition_1km,1000.0,OLYMPIC DAM,XE04,True,True,competition_1km_00515_00113,68.4,True,True,True,True
+competition_1km,1000.0,OAK DAM WEST,XE02,False,True,competition_1km_00543_00052,251.6,True,True,True,True
+competition_1km,1000.0,OAK DAM EAST,XE02,False,True,,2644.4,False,,,
+competition_1km,1000.0,KHAMSIN,XE01,False,True,,17530.9,False,,,
+competition_1km,1000.0,PUNT HILL,XE05,False,True,,28893.4,False,,,
+competition_1km,1000.0,CARRAPATEENA,XE01,False,True,,25853.3,False,,,
+competition_1km,1000.0,FREMANTLE DOCTOR,XE01,False,True,,28061.1,False,,,
+competition_1km,1000.0,HILLSIDE,XE06,False,True,,352264.8,False,,,
+corridor_2p5km,2500.0,PROMINENT HILL,XE03,False,True,corridor_2p5km_00248_00162,965.8,True,True,True,True
+corridor_2p5km,2500.0,OLYMPIC DAM,XE04,True,True,corridor_2p5km_00297_00128,794.7,True,True,True,True
+corridor_2p5km,2500.0,OAK DAM WEST,XE02,False,True,,17649.3,False,,,
+corridor_2p5km,2500.0,OAK DAM EAST,XE02,False,True,,14599.8,False,,,
+corridor_2p5km,2500.0,KHAMSIN,XE01,False,True,,25403.7,False,,,
+corridor_2p5km,2500.0,PUNT HILL,XE05,False,True,,18745.8,False,,,
+corridor_2p5km,2500.0,CARRAPATEENA,XE01,False,True,,27505.6,False,,,
+corridor_2p5km,2500.0,FREMANTLE DOCTOR,XE01,False,True,,25789.8,False,,,
+corridor_2p5km,2500.0,HILLSIDE,XE06,False,True,,265025.0,False,,,
+craton_5km,5000.0,PROMINENT HILL,XE03,False,True,craton_5km_00126_00137,1012.3,True,True,True,True
+craton_5km,5000.0,OLYMPIC DAM,XE04,True,True,craton_5km_00150_00120,2189.1,True,True,True,True
+craton_5km,5000.0,OAK DAM WEST,XE02,False,True,craton_5km_00156_00108,251.6,True,True,True,True
+craton_5km,5000.0,OAK DAM EAST,XE02,False,True,craton_5km_00157_00108,1755.0,True,True,False,True
+craton_5km,5000.0,KHAMSIN,XE01,False,True,craton_5km_00160_00103,2648.5,True,True,False,True
+craton_5km,5000.0,PUNT HILL,XE05,False,True,craton_5km_00161_00094,2806.8,True,True,False,True
+craton_5km,5000.0,CARRAPATEENA,XE01,False,True,craton_5km_00161_00102,1636.0,True,True,False,True
+craton_5km,5000.0,FREMANTLE DOCTOR,XE01,False,True,craton_5km_00162_00103,2807.6,True,True,False,True
+craton_5km,5000.0,HILLSIDE,XE06,False,True,craton_5km_00165_00028,1009.2,True,True,False,True

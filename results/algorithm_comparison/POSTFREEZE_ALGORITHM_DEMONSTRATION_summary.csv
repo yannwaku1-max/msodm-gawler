@@ -1,0 +1,6 @@
+model,heldout_mean_clusterMAX,stability_median_rho,stability_min_rho,free_params_median,needs_random_seed
+"LOGISTIC  L2, C=0.25",0.7959,0.9553,0.8638,4,no
+REGRESSION TREE  depth 5,0.4899,0.1226,-0.2841,24,yes
+RANDOM FOREST  500 trees,0.6967,0.6051,0.4153,17923,yes
+SVM  RBF kernel,0.6885,0.8728,0.5767,128,no
+NEURAL NET  1x8 hidden,0.5859,0.9803,0.9626,41,yes

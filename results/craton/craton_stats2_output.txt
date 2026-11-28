@@ -1,0 +1,24 @@
+pairs 176222151; non-overlapping intervals (any support): 211130 = 0.120%
+SC01 floor 0.101536 onshore cells 18774
+onshore cells with S_eff(SC01) > floor+0.3 (modern magnetics credited): 63.0%
+onshore cells above floor at all: 69.4%
+SC01 onshore mean 0.4903 median 0.7140 p10 0.1015 p90 0.7156
+SC03 onshore mean 0.5353 median 0.7665 p10 0.1283 p90 0.7665
+SC06 onshore mean 0.2441 median 0.2543 p10 0.2265 p90 0.2543
+SC04 onshore mean 0.1438 median 0.1469 p10 0.1386 p90 0.1469
+SC05 onshore mean 0.0004 median 0.0004 p10 0.0004 p90 0.0004
+SC07 onshore mean 0.7670 median 0.9351 p10 0.4774 p90 0.9351
+holes inside craton outline: 17185; cover median 13.0 m, p75 30.0, p90 60.0, share > 100 m 4.1%, > 300 m 1.0%
+W<=0.50 share: top5 72.4%, all 67.5%
+>10 km from basement hole: top5 41.9%, all 60.0%
+          site_name  C_K1  C_K2  C_K4  C_K6  s_A01  s_A03  s_A04  s_A06  s_D01  s_D02
+0      CARRAPATEENA  0.57  0.00  0.39   NaN   0.54   0.49   0.67   0.97   0.09   0.70
+1  FREMANTLE DOCTOR  0.56  0.00  0.29   NaN   0.64   0.44   0.67   0.83   0.07   0.51
+2           KHAMSIN  0.52  0.00  0.56   NaN   0.30   0.48   0.67   0.95   0.15   0.97
+3      OAK DAM EAST  0.56  0.52  0.62   NaN   0.86   0.34   0.67   0.87   0.46   0.79
+4      OAK DAM WEST  0.37  0.28  0.43   NaN   0.59   0.41   0.00   0.80   0.51   0.35
+5    PROMINENT HILL  0.90  0.68  0.86  0.57   0.96   0.91   1.00   0.91   0.79   0.92
+6       OLYMPIC DAM  0.74  1.00  0.67   NaN   0.98   0.73   0.67   0.94   0.50   0.84
+7         PUNT HILL  0.62  1.00  0.69   NaN   0.06   0.63   1.00   0.95   0.74   0.65
+8          HILLSIDE  0.81  0.04  0.85   NaN   0.45   0.99   1.00    NaN    NaN   0.85
+craton medians {'C_K1': 0.44999998807907104, 'C_K2': 0.8399999737739563, 'C_K4': 0.5099999904632568}

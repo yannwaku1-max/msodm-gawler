@@ -1,0 +1,41 @@
+onshore cells 18774 area km2 469350
+holes total 26503 cover median/p90 (m) 11.99993516 88.36672225199987
+onshore cells with >=1 basement-intersecting hole: 2412 (12.85%)
+cells with centre farther than 5 km from any basement hole: 77.10%
+cells with centre farther than 10 km from any basement hole: 60.02%
+cells with centre farther than 25 km from any basement hole: 33.41%
+median distance cell centre to nearest basement hole (km): 14.2
+F quantiles [0.028 0.34  0.493 0.615 0.915]
+                         cells    pct
+support_weight_informed              
+0.45                     11418  60.82
+0.50                      1256   6.69
+0.65                      4714  25.11
+0.70                      1386   7.38
+C_K1 observed in 18774 cells = 100.0%
+C_K2 observed in 6100 cells = 32.5%
+C_K4 observed in 18774 cells = 100.0%
+C_K6 observed in 2642 cells = 14.1%
+W=0.45 n=11418 threshold dF>1.222 separable pairs 0
+W=0.50 n=1256 threshold dF>1.000 separable pairs 0
+W=0.65 n=4714 threshold dF>0.538 separable pairs 90841
+W=0.70 n=1386 threshold dF>0.429 separable pairs 21576
+pairs total 176222151; same-support 78036139 (44.3%); separable 112417 (0.0638% of all pairs)
+top 5% cells 939; W composition:
+support_weight_informed
+0.45    57.7
+0.50    14.7
+0.65    20.9
+0.70     6.7
+Name: proportion, dtype: float64
+top-5% cells with basement hole in cell: 25.35%; farther than 10 km from one: 41.9%
+          site_name cluster_id  F_baseline_ordinal_index  percentile_within_grid_onshore  support_weight_informed       L       U  dist_bh_km  baseline_percentile  ml_percentile
+0      CARRAPATEENA       XE01                    0.3417                          0.2520                     0.65  0.2221  0.5721      1.8839               0.2520         0.5251
+1  FREMANTLE DOCTOR       XE01                    0.3027                          0.1935                     0.65  0.1967  0.5467      4.8747               0.1935         0.4962
+2           KHAMSIN       XE01                    0.3727                          0.2949                     0.65  0.2423  0.5923      1.6717               0.2949         0.5185
+3      OAK DAM EAST       XE02                    0.5687                          0.6598                     0.65  0.3696  0.7196      1.7905               0.6598         0.5586
+4      OAK DAM WEST       XE02                    0.3602                          0.2775                     0.65  0.2341  0.5841      3.5681               0.2775         0.1812
+5    PROMINENT HILL       XE03                    0.8015                          0.9827                     0.70  0.5610  0.8610      6.1123               0.9827         0.9786
+6       OLYMPIC DAM       XE04                    0.7989                          0.9817                     0.65  0.5193  0.8693      7.2100               0.9817         0.8048
+7         PUNT HILL       XE05                    0.7581                          0.9570                     0.65  0.4928  0.8428      0.7878               0.9570         0.9561
+8          HILLSIDE       XE06                    0.5853                          0.6947                     0.65  0.3804  0.7304      0.4712               0.6947         0.9401
